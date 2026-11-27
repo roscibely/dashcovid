@@ -24,8 +24,9 @@ st.plotly_chart(fig1, width='stretch')
 
 
 # Questão 4 
-filtro = df.query('(Country == "Brazil" or Country == "United States of America" or Country == "India") and Date_reported == "2020-07-31"')
-fig2 = px.pie(filtro, values = 'Cumulative_deaths', names = 'Country',
-title = 'Número de Mortes Acumuladas de Covid-19 - BRAZIL X EUA X India')
+data = pd.Timestamp('2020-07-31')
+filtro = df.query('(Country == "Brazil" or Country == "United States of America" or Country == "India") and Date_reported == @data')
+
+fig2 = px.pie(filtro,values='Cumulative_deaths',names='Country',title='Número de Mortes Acumuladas de Covid-19 - BRAZIL X EUA X India')
 
 st.plotly_chart(fig2, width='stretch')
