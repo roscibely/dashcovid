@@ -21,3 +21,10 @@ fig1.show()
 
 # Questão 3 
 st.plotly_chart(fig1, use_container_width=True)
+
+
+# Questão 4 
+filtro = df.query('(Country == "Brazil" or Country == "United States of America" or Country == "India") and Date_reported == "2020-07-31"')
+fig2 = px.pie(filtro, values = 'Cumulative_deaths', names = 'Country',
+title = 'Número de Mortes Acumuladas de Covid-19 - BRAZIL X EUA X India')
+fig2.show()
