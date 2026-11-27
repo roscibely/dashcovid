@@ -26,7 +26,7 @@ dashcovid/
 
 O projeto utiliza o arquivo `WHO_time_series.csv`, que contém dados de séries temporais relacionados à COVID-19.
 
-## 👩‍🏫 Professora
+## 👩‍🏫 Professora \ Monitora
 
 **Profa. Rosana Rego**
 
