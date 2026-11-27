@@ -17,14 +17,15 @@ df['Date_reported'] = pd.to_datetime(df['Date_reported'])
 fig1 = px.line(df, x = 'Date_reported', y = 'Cumulative_cases',
 color = 'Country', title = 'Número de Casos Acumulados de Covid-19 por País')
 fig1.update_layout(xaxis_title = 'Data', yaxis_title = 'Número de Casos')
-fig1.show()
+
 
 # Questão 3 
-st.plotly_chart(fig1, use_container_width=True)
+st.plotly_chart(fig1, width='stretch')
 
 
 # Questão 4 
 filtro = df.query('(Country == "Brazil" or Country == "United States of America" or Country == "India") and Date_reported == "2020-07-31"')
 fig2 = px.pie(filtro, values = 'Cumulative_deaths', names = 'Country',
 title = 'Número de Mortes Acumuladas de Covid-19 - BRAZIL X EUA X India')
-fig2.show()
+
+st.plotly_chart(fig2, width='stretch')
