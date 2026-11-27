@@ -13,7 +13,6 @@ Original file is located at
 * a) Configure seu Google Colab para viabilizar a criação do dashboard:
 """
 
-!pip install -q streamlit
 
 """
 * b) Importe as seguintes bibliotecas:
